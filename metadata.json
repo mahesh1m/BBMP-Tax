@@ -1,0 +1,8 @@
+{
+  "name": "BBMP Tax & Document Repository",
+  "description": "A secure and organized repository for Mahesh's property tax receipts, Khata documents, and legal acknowledgements for Flat 308, Sai Himaja Apartments.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
